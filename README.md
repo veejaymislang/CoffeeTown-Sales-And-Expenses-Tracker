@@ -245,4 +245,4 @@ The application uses the following main tables:
 
 ---
 
-**Made with ☕ by itsmarielrequina, and friends**
+**Made with ☕ by VeejayMislang, itsmarielrequina, Au James Lagura**
